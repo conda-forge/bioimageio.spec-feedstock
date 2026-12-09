@@ -1,5 +1,5 @@
 {% set name = "bioimageio.spec" %}
-{% set version = "0.5.16.0" %}
+{% set version = "0.5.17.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/bioimageio_spec-{{ version }}.tar.gz
-  sha256: 0ecfb01803fc75fadd21b1617c17e56cb7d83fa9dbe55477cb598cf61fa79f97
+  sha256: 86d52a0967bb04dfd67f3f057dde8b834a7f2f5af1b2f71962373c290bd3a4a3
 
 build:
   number: 0
